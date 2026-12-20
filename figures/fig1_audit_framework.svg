@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Times New Roman, Times, serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#222"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="900" fill="#ffffff"/>
+
+  <!-- ===== INPUT BAND ===== -->
+  <rect x="40" y="30" width="1520" height="150" rx="10" fill="#f2f2f2" stroke="#222" stroke-width="2"/>
+  <text x="800" y="64" text-anchor="middle" font-size="27" font-weight="bold">Input: early-warning models trained on OULAD (Section 3.1)</text>
+  <!-- data box -->
+  <rect x="70" y="84" width="420" height="78" rx="6" fill="#fff" stroke="#222" stroke-width="1.5"/>
+  <text x="280" y="114" text-anchor="middle" font-size="22">Weekly features, weeks 0 to k−1</text>
+  <text x="280" y="144" text-anchor="middle" font-size="22">Horizons W5, W10, W15 · Presentations B, J</text>
+  <!-- split box -->
+  <rect x="590" y="84" width="420" height="78" rx="6" fill="#fff" stroke="#222" stroke-width="1.5"/>
+  <text x="800" y="114" text-anchor="middle" font-size="22">Train: fit · Validation: early stopping and R</text>
+  <text x="800" y="144" text-anchor="middle" font-size="22">Test: audit only · Two splits, two hold-outs</text>
+  <!-- models box -->
+  <rect x="1110" y="84" width="420" height="78" rx="6" fill="#fff" stroke="#222" stroke-width="1.5"/>
+  <text x="1320" y="114" text-anchor="middle" font-size="20">Six models: LogReg, XGBoost, CNN2D–LSTM,</text>
+  <text x="1320" y="144" text-anchor="middle" font-size="20">GRU-Only, BiGRU-Attention, Transformer</text>
+  <line x1="490" y1="123" x2="586" y2="123" stroke="#222" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="1010" y1="123" x2="1106" y2="123" stroke="#222" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- arrow down from input -->
+  <line x1="800" y1="180" x2="800" y2="222" stroke="#222" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="815" y="208" font-size="20" font-style="italic">per-student risk probabilities p<tspan baseline-shift="sub" font-size="15">m</tspan>(i)</text>
+
+  <!-- ===== FOUR STEPS ===== -->
+  <!-- Step boxes: x = 40, 430, 820, 1210 ; width 350 ; y 230 ; h 400 -->
+  <g>
+    <rect x="40" y="230" width="350" height="400" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+    <rect x="40" y="230" width="350" height="70" rx="10" fill="#d9d9d9" stroke="#222" stroke-width="2"/>
+    <text x="215" y="260" text-anchor="middle" font-size="25" font-weight="bold">Step 1</text>
+    <text x="215" y="289" text-anchor="middle" font-size="23" font-weight="bold">Rashomon set</text>
+    <text x="62" y="345" font-size="21">• Validation AUC of each model</text>
+    <text x="62" y="385" font-size="21">• Keep models within ε of</text>
+    <text x="80" y="413" font-size="21">the best: R<tspan baseline-shift="sub" font-size="15">h</tspan> (Eq. 1)</text>
+    <text x="62" y="453" font-size="21">• Report size and members</text>
+    <text x="62" y="493" font-size="21">• Sensitivity: test-based R</text>
+    <text x="215" y="595" text-anchor="middle" font-size="20" font-style="italic">Which models are</text>
+    <text x="215" y="619" text-anchor="middle" font-size="20" font-style="italic">equally accurate?</text>
+  </g>
+  <g>
+    <rect x="430" y="230" width="350" height="400" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+    <rect x="430" y="230" width="350" height="70" rx="10" fill="#d9d9d9" stroke="#222" stroke-width="2"/>
+    <text x="605" y="260" text-anchor="middle" font-size="25" font-weight="bold">Step 2</text>
+    <text x="605" y="289" text-anchor="middle" font-size="23" font-weight="bold">Decision ambiguity</text>
+    <text x="452" y="345" font-size="21">• Ambiguity at threshold τ</text>
+    <text x="470" y="373" font-size="21">(Eq. 2)</text>
+    <text x="452" y="413" font-size="21">• Top-b selection stability,</text>
+    <text x="470" y="441" font-size="21">frequency f<tspan baseline-shift="sub" font-size="15">i</tspan>, disjoint</text>
+    <text x="470" y="469" font-size="21">groups (Eqs. 3–5)</text>
+    <text x="452" y="509" font-size="21">• Seed baseline</text>
+    <text x="605" y="595" text-anchor="middle" font-size="20" font-style="italic">Do they flag the</text>
+    <text x="605" y="619" text-anchor="middle" font-size="20" font-style="italic">same students?</text>
+  </g>
+  <g>
+    <rect x="820" y="230" width="350" height="400" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+    <rect x="820" y="230" width="350" height="70" rx="10" fill="#d9d9d9" stroke="#222" stroke-width="2"/>
+    <text x="995" y="260" text-anchor="middle" font-size="25" font-weight="bold">Step 3</text>
+    <text x="995" y="289" text-anchor="middle" font-size="23" font-weight="bold">Robust plans</text>
+    <text x="842" y="345" font-size="21">• K nearest donors (same course)</text>
+    <text x="842" y="385" font-size="21">• Past of i + observed next</text>
+    <text x="860" y="413" font-size="21">five weeks of a donor</text>
+    <text x="842" y="453" font-size="21">• Robust if valid for all</text>
+    <text x="860" y="481" font-size="21">models of R<tspan baseline-shift="sub" font-size="15">k+5</tspan> (Eq. 6)</text>
+    <text x="842" y="521" font-size="21">• Cost, price of robustness</text>
+    <text x="860" y="549" font-size="21">(Eqs. 7–8), Algorithm 1</text>
+    <text x="995" y="595" text-anchor="middle" font-size="20" font-style="italic">Do their plans hold</text>
+    <text x="995" y="619" text-anchor="middle" font-size="20" font-style="italic">across models?</text>
+  </g>
+  <g>
+    <rect x="1210" y="230" width="350" height="400" rx="10" fill="#fff" stroke="#222" stroke-width="2"/>
+    <rect x="1210" y="230" width="350" height="70" rx="10" fill="#d9d9d9" stroke="#222" stroke-width="2"/>
+    <text x="1385" y="260" text-anchor="middle" font-size="25" font-weight="bold">Step 4</text>
+    <text x="1385" y="289" text-anchor="middle" font-size="23" font-weight="bold">Abstention and trade-off</text>
+    <text x="1232" y="345" font-size="21">• Abstain by margin,</text>
+    <text x="1250" y="373" font-size="21">disagreement U or</text>
+    <text x="1250" y="401" font-size="21">instability T</text>
+    <text x="1232" y="441" font-size="21">• Risk–coverage, AURC (Eq. 9)</text>
+    <text x="1232" y="481" font-size="21">• Robustness–need trade-off:</text>
+    <text x="1250" y="509" font-size="21">four selection policies</text>
+    <text x="1250" y="537" font-size="21">at equal budget</text>
+    <text x="1385" y="595" text-anchor="middle" font-size="20" font-style="italic">Does disagreement</text>
+    <text x="1385" y="619" text-anchor="middle" font-size="20" font-style="italic">signal errors?</text>
+  </g>
+  <!-- arrows between steps -->
+  <line x1="390" y1="430" x2="426" y2="430" stroke="#222" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="780" y1="430" x2="816" y2="430" stroke="#222" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="1170" y1="430" x2="1206" y2="430" stroke="#222" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- arrow down to output -->
+  <line x1="800" y1="660" x2="800" y2="700" stroke="#222" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="215" y1="630" x2="215" y2="660" stroke="#222" stroke-width="2"/>
+  <line x1="1385" y1="630" x2="1385" y2="660" stroke="#222" stroke-width="2"/>
+  <line x1="605" y1="630" x2="605" y2="660" stroke="#222" stroke-width="2"/>
+  <line x1="995" y1="630" x2="995" y2="660" stroke="#222" stroke-width="2"/>
+  <line x1="215" y1="660" x2="1385" y2="660" stroke="#222" stroke-width="2"/>
+
+  <!-- ===== OUTPUT ===== -->
+  <rect x="40" y="705" width="1520" height="165" rx="10" fill="#f2f2f2" stroke="#222" stroke-width="2"/>
+  <text x="800" y="742" text-anchor="middle" font-size="27" font-weight="bold">Output: audit report on the test students</text>
+  <text x="800" y="782" text-anchor="middle" font-size="22">Size of R · share of ambiguous students · selection stability · share of students with a robust plan</text>
+  <text x="800" y="814" text-anchor="middle" font-size="22">price of robustness · value of disagreement for abstention · robustness–need trade-off</text>
+  <text x="800" y="850" text-anchor="middle" font-size="21" font-style="italic">The core audit requires no retraining; the seed baseline, the extended sets and the hold-outs are optional extensions.</text>
+</svg>
