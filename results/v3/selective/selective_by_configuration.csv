@@ -1,0 +1,69 @@
+split,Presentation,Horizon,n,students,comparison,estimate,CI95,SE,MDE_80%,significant
+42,B,W5,1495,1420,U - margin (dAURC x100),4.463,"[2.879, 6.132]",0.798,2.234,True
+42,B,W5,1495,1420,margin+U - margin (dAURC x100),0.089,"[-0.152, 0.254]",0.105,0.294,False
+42,B,W5,1495,1420,"extra error at equal margin, high vs low U (points)",0.09,"[-5.28, 3.44]",2.24,6.28,False
+42,B,W10,1417,1348,U - margin (dAURC x100),1.576,"[0.624, 2.507]",0.488,1.365,True
+42,B,W10,1417,1348,margin+U - margin (dAURC x100),-0.079,"[-0.267, 0.099]",0.095,0.265,False
+42,B,W10,1417,1348,T - margin (dAURC x100),10.743,"[8.350, 13.348]",1.265,3.543,True
+42,B,W10,1417,1348,margin+T - margin (dAURC x100),0.007,"[-0.197, 0.186]",0.095,0.267,False
+42,B,W10,1417,1348,margin+U+T - margin (dAURC x100),-0.081,"[-0.319, 0.136]",0.117,0.327,False
+42,B,W10,1417,1348,"extra error at equal margin, high vs low U (points)",3.83,"[-0.12, 8.26]",2.14,6.0,False
+42,B,W10,1417,1348,"extra error at equal margin, high vs low T (points)",0.16,"[-3.73, 4.68]",2.24,6.26,False
+42,B,W15,1363,1297,U - margin (dAURC x100),1.724,"[1.033, 2.498]",0.388,1.086,True
+42,B,W15,1363,1297,margin+U - margin (dAURC x100),0.061,"[-0.007, 0.131]",0.035,0.099,False
+42,B,W15,1363,1297,T - margin (dAURC x100),6.303,"[4.553, 8.124]",0.894,2.502,True
+42,B,W15,1363,1297,margin+T - margin (dAURC x100),0.641,"[0.039, 1.542]",0.403,1.128,True
+42,B,W15,1363,1297,margin+U+T - margin (dAURC x100),0.491,"[0.078, 1.123]",0.274,0.768,True
+42,B,W15,1363,1297,"extra error at equal margin, high vs low U (points)",-0.86,"[-4.64, 3.48]",2.04,5.7,False
+42,B,W15,1363,1297,"extra error at equal margin, high vs low T (points)",-0.86,"[-4.35, 3.31]",1.99,5.56,False
+42,J,W5,2386,2243,U - margin (dAURC x100),6.824,"[4.912, 8.629]",0.925,2.591,True
+42,J,W5,2386,2243,margin+U - margin (dAURC x100),0.25,"[0.017, 0.513]",0.133,0.371,True
+42,J,W5,2386,2243,"extra error at equal margin, high vs low U (points)",1.23,"[-2.92, 4.32]",1.83,5.11,False
+42,J,W10,2291,2157,U - margin (dAURC x100),4.649,"[3.418, 6.055]",0.654,1.832,True
+42,J,W10,2291,2157,margin+U - margin (dAURC x100),0.076,"[0.020, 0.133]",0.03,0.084,True
+42,J,W10,2291,2157,T - margin (dAURC x100),9.988,"[8.102, 11.996]",0.998,2.793,True
+42,J,W10,2291,2157,margin+T - margin (dAURC x100),0.079,"[-0.040, 0.189]",0.057,0.16,False
+42,J,W10,2291,2157,margin+U+T - margin (dAURC x100),0.111,"[-0.011, 0.226]",0.06,0.169,False
+42,J,W10,2291,2157,"extra error at equal margin, high vs low U (points)",-0.46,"[-3.56, 3.28]",1.77,4.96,False
+42,J,W10,2291,2157,"extra error at equal margin, high vs low T (points)",2.5,"[-0.45, 6.08]",1.68,4.69,False
+42,J,W15,2212,2093,U - margin (dAURC x100),1.389,"[0.641, 2.235]",0.41,1.149,True
+42,J,W15,2212,2093,margin+U - margin (dAURC x100),-0.22,"[-0.401, -0.025]",0.096,0.268,True
+42,J,W15,2212,2093,T - margin (dAURC x100),5.563,"[3.937, 7.293]",0.877,2.455,True
+42,J,W15,2212,2093,margin+T - margin (dAURC x100),-0.264,"[-0.535, -0.008]",0.129,0.362,True
+42,J,W15,2212,2093,margin+U+T - margin (dAURC x100),-0.391,"[-0.659, -0.107]",0.139,0.39,True
+42,J,W15,2212,2093,"extra error at equal margin, high vs low U (points)",4.45,"[1.61, 7.88]",1.64,4.6,True
+42,J,W15,2212,2093,"extra error at equal margin, high vs low T (points)",4.81,"[1.62, 8.25]",1.71,4.79,True
+43,B,W5,1486,1418,U - margin (dAURC x100),6.796,"[4.735, 8.852]",1.057,2.961,True
+43,B,W5,1486,1418,margin+U - margin (dAURC x100),0.065,"[-0.072, 0.182]",0.066,0.184,False
+43,B,W5,1486,1418,"extra error at equal margin, high vs low U (points)",-1.04,"[-5.36, 4.18]",2.36,6.61,False
+43,B,W10,1414,1353,U - margin (dAURC x100),1.163,"[0.277, 2.112]",0.469,1.312,True
+43,B,W10,1414,1353,margin+U - margin (dAURC x100),0.257,"[-0.075, 0.702]",0.196,0.549,False
+43,B,W10,1414,1353,T - margin (dAURC x100),10.469,"[7.792, 13.010]",1.382,3.87,True
+43,B,W10,1414,1353,margin+T - margin (dAURC x100),0.176,"[-0.133, 0.540]",0.172,0.481,False
+43,B,W10,1414,1353,margin+U+T - margin (dAURC x100),0.25,"[-0.133, 0.688]",0.217,0.609,False
+43,B,W10,1414,1353,"extra error at equal margin, high vs low U (points)",4.66,"[-0.17, 8.72]",2.27,6.35,False
+43,B,W10,1414,1353,"extra error at equal margin, high vs low T (points)",1.26,"[-2.04, 6.73]",2.29,6.4,False
+43,B,W15,1365,1310,U - margin (dAURC x100),0.728,"[0.021, 1.408]",0.362,1.014,True
+43,B,W15,1365,1310,margin+U - margin (dAURC x100),-0.05,"[-0.214, 0.089]",0.078,0.219,False
+43,B,W15,1365,1310,T - margin (dAURC x100),8.197,"[6.020, 10.261]",1.104,3.092,True
+43,B,W15,1365,1310,margin+T - margin (dAURC x100),0.138,"[-0.083, 0.351]",0.108,0.303,False
+43,B,W15,1365,1310,margin+U+T - margin (dAURC x100),0.07,"[-0.238, 0.425]",0.174,0.486,False
+43,B,W15,1365,1310,"extra error at equal margin, high vs low U (points)",3.62,"[-0.44, 7.66]",2.09,5.86,False
+43,B,W15,1365,1310,"extra error at equal margin, high vs low T (points)",-1.95,"[-5.61, 2.32]",2.06,5.78,False
+43,J,W5,2409,2279,U - margin (dAURC x100),5.163,"[3.419, 6.853]",0.86,2.409,True
+43,J,W5,2409,2279,margin+U - margin (dAURC x100),0.002,"[-0.297, 0.258]",0.139,0.388,False
+43,J,W5,2409,2279,"extra error at equal margin, high vs low U (points)",1.65,"[-1.57, 5.66]",1.9,5.33,False
+43,J,W10,2305,2185,U - margin (dAURC x100),1.428,"[0.677, 2.200]",0.404,1.133,True
+43,J,W10,2305,2185,margin+U - margin (dAURC x100),-0.099,"[-0.283, 0.077]",0.092,0.257,False
+43,J,W10,2305,2185,T - margin (dAURC x100),9.213,"[7.348, 11.220]",0.982,2.749,True
+43,J,W10,2305,2185,margin+T - margin (dAURC x100),0.033,"[-0.102, 0.167]",0.067,0.189,False
+43,J,W10,2305,2185,margin+U+T - margin (dAURC x100),-0.105,"[-0.300, 0.073]",0.096,0.268,False
+43,J,W10,2305,2185,"extra error at equal margin, high vs low U (points)",3.53,"[0.89, 7.58]",1.7,4.77,True
+43,J,W10,2305,2185,"extra error at equal margin, high vs low T (points)",2.31,"[-0.48, 6.12]",1.68,4.7,False
+43,J,W15,2236,2128,U - margin (dAURC x100),2.31,"[1.298, 3.418]",0.538,1.507,True
+43,J,W15,2236,2128,margin+U - margin (dAURC x100),0.016,"[-0.112, 0.132]",0.062,0.174,False
+43,J,W15,2236,2128,T - margin (dAURC x100),7.747,"[6.091, 9.433]",0.853,2.389,True
+43,J,W15,2236,2128,margin+T - margin (dAURC x100),0.163,"[0.054, 0.281]",0.058,0.163,True
+43,J,W15,2236,2128,margin+U+T - margin (dAURC x100),0.06,"[-0.084, 0.199]",0.073,0.204,False
+43,J,W15,2236,2128,"extra error at equal margin, high vs low U (points)",4.05,"[0.98, 7.40]",1.6,4.47,True
+43,J,W15,2236,2128,"extra error at equal margin, high vs low T (points)",1.01,"[-2.16, 4.14]",1.63,4.57,False

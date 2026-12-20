@@ -1,0 +1,13 @@
+eps,alpha,comparison,mean_over_12,CI95,significant,range
+0.05,0.05,ambiguity: reconciled - original (pts),-13.6247,"[-14.1677, -13.1562]",True,-16.2637 to -11.1903
+0.05,0.05,AUC: average - reconciled model (mean),0.0041,"[0.0029, 0.0052]",True,-0.0005 to 0.0074
+0.05,0.05,Brier: average - reconciled model (mean),0.0022,"[0.0014, 0.0029]",True,-0.0017 to 0.0120
+0.05,0.05,precision@20: average - reconciled model (pts),0.3669,"[-0.0610, 0.7339]",False,-0.9502 to 1.7842
+0.05,0.05,AUC: average of reconciled - average,-0.0035,"[-0.0046, -0.0024]",True,-0.0068 to 0.0010
+0.05,0.05,precision@20: average of reconciled - average (pts),-0.2215,"[-0.7272, 0.1764]",False,-1.4523 to 1.3575
+0.02,0.02,ambiguity: reconciled - original (pts),-16.2089,"[-16.7372, -15.7421]",True,-18.8425 to -13.5957
+0.02,0.02,AUC: average - reconciled model (mean),0.0027,"[0.0016, 0.0038]",True,-0.0008 to 0.0056
+0.02,0.02,Brier: average - reconciled model (mean),0.0023,"[0.0015, 0.0031]",True,-0.0023 to 0.0128
+0.02,0.02,precision@20: average - reconciled model (pts),0.4436,"[0.0392, 0.8818]",True,-0.7128 to 1.7012
+0.02,0.02,AUC: average of reconciled - average,-0.0026,"[-0.0037, -0.0015]",True,-0.0054 to 0.0009
+0.02,0.02,precision@20: average of reconciled - average (pts),-0.4472,"[-0.8920, 0.0088]",False,-1.6598 to 0.7326

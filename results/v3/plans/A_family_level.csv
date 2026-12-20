@@ -1,0 +1,13 @@
+pool,cal,Horizon,configs,robust_found_%_mean,single_found_%_mean,single_invalid_%_mean,PoR_%_range,PoR_noscore_%_range
+heldout,platt,W10,4,52.0,75.1,66.8,20.4 to 29.0,20.3 to 32.5
+heldout,platt,W5,4,78.6,95.1,53.7,7.7 to 14.3,8.4 to 15.4
+heldout,raw,W10,4,42.2,71.4,77.2,17.2 to 32.6,19.9 to 38.8
+heldout,raw,W5,4,68.1,93.1,68.4,11.7 to 22.3,14.5 to 24.8
+prev_year,platt,W10,4,46.2,67.1,61.7,13.5 to 26.4,12.9 to 27.1
+prev_year,platt,W5,4,63.4,83.0,53.4,9.2 to 25.1,12.4 to 35.6
+prev_year,raw,W10,4,37.5,63.8,73.3,14.4 to 27.5,14.7 to 33.4
+prev_year,raw,W5,4,56.7,81.9,70.9,13.7 to 27.2,15.2 to 36.8
+train,platt,W10,4,38.8,61.4,68.4,20.6 to 30.7,23.9 to 33.4
+train,platt,W5,4,67.5,85.6,51.7,6.4 to 12.3,7.1 to 16.1
+train,raw,W10,4,34.6,58.9,77.2,22.6 to 52.5,30.7 to 70.5
+train,raw,W5,4,60.3,82.9,66.9,10.9 to 16.9,11.8 to 18.9

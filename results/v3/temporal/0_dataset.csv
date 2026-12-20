@@ -1,0 +1,7 @@
+Presentation,Horizon,train_2013,val_2013,test_2014,excluded_2014_already_seen_in_2013,at_risk_train_%,at_risk_test_%,test_modules_not_in_2013,R,size_R
+B,W5,3412,683,6210,218,48.8,47.2,"CCC,EEE,GGG",XGBoost,1
+B,W10,3241,650,5909,203,46.1,44.5,"CCC,EEE,GGG","XGBoost,CNN2D-LSTM,GRU-Only,BiGRU-Attention,Transformer",5
+B,W15,3112,627,5695,182,43.9,42.3,"CCC,EEE,GGG","XGBoost,CNN2D-LSTM,GRU-Only,Transformer",4
+J,W5,6355,1270,8418,684,41.3,38.8,CCC,"XGBoost,GRU-Only,BiGRU-Attention,Transformer",4
+J,W10,6143,1231,8086,619,39.3,36.1,CCC,"XGBoost,CNN2D-LSTM,GRU-Only,BiGRU-Attention,Transformer",5
+J,W15,5941,1176,7864,543,37.2,34.1,CCC,"LogReg,XGBoost,CNN2D-LSTM,GRU-Only,BiGRU-Attention",5

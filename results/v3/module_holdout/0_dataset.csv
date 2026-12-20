@@ -1,0 +1,14 @@
+Presentation,Horizon,held_out_module,train,val,test,excluded_test_students_seen_in_other_modules,at_risk_test_%,R,size_R,skipped
+B,W10,BBB,6099,1220,2682,2,43.0,"LogReg,XGBoost,CNN2D-LSTM,GRU-Only,BiGRU-Attention,Transformer",6,False
+B,W10,CCC,7238,1448,988,329,46.2,"LogReg,XGBoost,CNN2D-LSTM,GRU-Only,BiGRU-Attention,Transformer",6,False
+B,W10,DDD,6654,1331,1913,105,51.9,"LogReg,XGBoost,CNN2D-LSTM,GRU-Only,BiGRU-Attention,Transformer",6,False
+B,W10,EEE,7853,1572,386,192,32.9,"LogReg,XGBoost,CNN2D-LSTM,GRU-Only,BiGRU-Attention,Transformer",6,False
+B,W10,FFF,6153,1232,2567,51,45.2,"XGBoost,CNN2D-LSTM,GRU-Only,BiGRU-Attention,Transformer",5,False
+B,W10,GGG,7680,1535,787,1,39.4,"XGBoost,CNN2D-LSTM,GRU-Only,BiGRU-Attention,Transformer",5,False
+J,W10,AAA,12816,2565,697,1,24.0,"LogReg,XGBoost,CNN2D-LSTM,GRU-Only,BiGRU-Attention,Transformer",6,False
+J,W10,BBB,10482,2097,3466,34,36.5,"LogReg,XGBoost,CNN2D-LSTM,GRU-Only,BiGRU-Attention,Transformer",6,False
+J,W10,CCC,11880,2377,1209,613,43.4,"XGBoost,CNN2D-LSTM,GRU-Only,BiGRU-Attention,Transformer",5,False
+J,W10,DDD,10953,2192,2693,241,46.7,"LogReg,XGBoost,CNN2D-LSTM,GRU-Only,BiGRU-Attention,Transformer",6,False
+J,W10,EEE,11831,2367,1603,278,32.1,"XGBoost,CNN2D-LSTM,GRU-Only,BiGRU-Attention,Transformer",5,False
+J,W10,FFF,10366,2074,3476,163,40.1,"LogReg,XGBoost,CNN2D-LSTM,GRU-Only,BiGRU-Attention,Transformer",6,False
+J,W10,GGG,12061,2413,1569,36,36.2,"LogReg,XGBoost,CNN2D-LSTM,GRU-Only,BiGRU-Attention,Transformer",6,False

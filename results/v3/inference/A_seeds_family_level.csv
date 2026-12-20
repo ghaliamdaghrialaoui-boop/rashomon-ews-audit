@@ -1,0 +1,5 @@
+comparison,estimate_pts,CI95,MDE_80%_pts,significant,configurations,significant_configs
+Rashomon - XGB seeds (full size),8.9,"[8.36, 9.40]",0.74,True,12,12
+Rashomon - GRU seeds (full size),5.07,"[4.60, 5.52]",0.66,True,12,11
+"Rashomon - XGB seeds (equal size, 3 models)",6.66,"[6.26, 7.03]",0.56,True,12,12
+"Rashomon - GRU seeds (equal size, 3 models)",3.92,"[3.56, 4.25]",0.48,True,12,12

@@ -1,0 +1,5 @@
+Presentation,Horizon,models_checked,n_targets,no_donor_module,robust_found_%,single_found_%,single_invalid_%,price_of_robustness_%,robust_schedule_consistent_%
+B,W5,5,3981,2356,25.1,34.5,62.0,13.3,0.2
+B,W10,4,2577,1453,18.5,27.8,74.3,22.9,48.2
+J,W5,5,2677,451,35.8,60.4,56.4,7.1,44.9
+J,W10,5,2084,365,7.4,39.8,94.3,50.5,60.4

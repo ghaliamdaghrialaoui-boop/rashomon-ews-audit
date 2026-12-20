@@ -1,0 +1,121 @@
+split,Presentation,Horizon,comparison,n_group,n_reference,n_missing,ambiguity_group_%,ambiguity_reference_%,estimate_pts,CI95,MDE_80%_pts,significant
+42,B,W5,gender: F - M (raw),666,829,0,21.9,17.0,4.91,"[1.13, 9.28]",5.85,True
+42,B,W5,gender: F - M (equal distance to threshold),666,829,0,21.9,17.0,0.1,"[-2.15, 2.69]",3.34,False
+42,B,W5,disability: Y - N (raw),138,1357,0,16.7,19.5,-2.79,"[-8.84, 4.07]",9.12,False
+42,B,W5,disability: Y - N (equal distance to threshold),138,1357,0,16.7,19.5,0.99,"[-4.33, 6.11]",7.33,False
+42,B,W5,imd_band: 0-50% (most deprived) - 50-100% (raw),760,670,65,20.3,18.4,1.9,"[-2.18, 5.89]",5.85,False
+42,B,W5,imd_band: 0-50% (most deprived) - 50-100% (equal distance to threshold),760,670,65,20.3,18.4,-0.96,"[-3.15, 1.43]",3.18,False
+42,B,W5,age_band: 35+ - 0-35 (raw),432,1063,0,18.1,19.7,-1.61,"[-5.69, 2.91]",6.04,False
+42,B,W5,age_band: 35+ - 0-35 (equal distance to threshold),432,1063,0,18.1,19.7,1.74,"[-0.87, 4.36]",3.71,False
+42,B,W5,highest_education: below A level - A level or higher (raw),596,899,0,20.1,18.6,1.56,"[-2.61, 5.67]",5.91,False
+42,B,W5,highest_education: below A level - A level or higher (equal distance to threshold),596,899,0,20.1,18.6,-0.12,"[-2.39, 2.19]",3.32,False
+42,B,W10,gender: F - M (raw),640,777,0,17.7,17.2,0.41,"[-3.30, 4.66]",5.69,False
+42,B,W10,gender: F - M (equal distance to threshold),640,777,0,17.7,17.2,-1.75,"[-4.01, 0.45]",3.23,False
+42,B,W10,disability: Y - N (raw),133,1284,0,15.8,17.6,-1.81,"[-8.21, 4.94]",9.17,False
+42,B,W10,disability: Y - N (equal distance to threshold),133,1284,0,15.8,17.6,-2.28,"[-5.73, 1.14]",5.0,False
+42,B,W10,imd_band: 0-50% (most deprived) - 50-100% (raw),714,644,59,17.8,17.5,0.24,"[-3.84, 4.28]",5.9,False
+42,B,W10,imd_band: 0-50% (most deprived) - 50-100% (equal distance to threshold),714,644,59,17.8,17.5,-1.09,"[-3.63, 1.37]",3.46,False
+42,B,W10,age_band: 35+ - 0-35 (raw),413,1004,0,17.9,17.2,0.69,"[-3.54, 4.95]",6.03,False
+42,B,W10,age_band: 35+ - 0-35 (equal distance to threshold),413,1004,0,17.9,17.2,1.91,"[-0.48, 4.62]",3.79,False
+42,B,W10,highest_education: below A level - A level or higher (raw),560,857,0,17.3,17.5,-0.18,"[-4.18, 3.86]",5.69,False
+42,B,W10,highest_education: below A level - A level or higher (equal distance to threshold),560,857,0,17.3,17.5,-2.72,"[-4.88, -0.63]",3.13,True
+42,B,W15,gender: F - M (raw),616,747,0,17.9,13.9,3.93,"[-0.00, 7.99]",5.79,False
+42,B,W15,gender: F - M (equal distance to threshold),616,747,0,17.9,13.9,0.01,"[-2.16, 2.26]",3.21,False
+42,B,W15,disability: Y - N (raw),128,1235,0,23.4,14.9,8.54,"[0.95, 16.33]",10.99,True
+42,B,W15,disability: Y - N (equal distance to threshold),128,1235,0,23.4,14.9,1.0,"[-2.57, 5.10]",5.47,False
+42,B,W15,imd_band: 0-50% (most deprived) - 50-100% (raw),682,622,59,16.4,15.6,0.83,"[-2.92, 5.06]",5.64,False
+42,B,W15,imd_band: 0-50% (most deprived) - 50-100% (equal distance to threshold),682,622,59,16.4,15.6,-0.42,"[-2.64, 1.78]",3.29,False
+42,B,W15,age_band: 35+ - 0-35 (raw),407,956,0,16.0,15.6,0.38,"[-3.87, 4.60]",6.03,False
+42,B,W15,age_band: 35+ - 0-35 (equal distance to threshold),407,956,0,16.0,15.6,3.35,"[0.60, 6.07]",3.8,True
+42,B,W15,highest_education: below A level - A level or higher (raw),533,830,0,17.6,14.5,3.18,"[-0.58, 7.05]",5.55,False
+42,B,W15,highest_education: below A level - A level or higher (equal distance to threshold),533,830,0,17.6,14.5,-1.05,"[-3.35, 1.08]",3.1,False
+42,J,W5,gender: F - M (raw),1058,1328,0,16.8,16.7,0.11,"[-2.85, 3.04]",4.27,False
+42,J,W5,gender: F - M (equal distance to threshold),1058,1328,0,16.8,16.7,-3.82,"[-5.80, -1.91]",2.72,True
+42,J,W5,disability: Y - N (raw),212,2174,0,15.1,16.9,-1.83,"[-7.00, 3.28]",7.13,False
+42,J,W5,disability: Y - N (equal distance to threshold),212,2174,0,15.1,16.9,-2.25,"[-4.98, 0.67]",4.03,False
+42,J,W5,imd_band: 0-50% (most deprived) - 50-100% (raw),1211,1089,86,17.9,15.6,2.31,"[-0.80, 5.02]",4.2,False
+42,J,W5,imd_band: 0-50% (most deprived) - 50-100% (equal distance to threshold),1211,1089,86,17.9,15.6,0.01,"[-2.07, 1.75]",2.75,False
+42,J,W5,age_band: 35+ - 0-35 (raw),712,1674,0,15.9,17.1,-1.27,"[-4.54, 2.23]",4.65,False
+42,J,W5,age_band: 35+ - 0-35 (equal distance to threshold),712,1674,0,15.9,17.1,2.58,"[0.27, 4.83]",3.28,True
+42,J,W5,highest_education: below A level - A level or higher (raw),967,1419,0,20.6,14.2,6.41,"[3.15, 9.68]",4.51,True
+42,J,W5,highest_education: below A level - A level or higher (equal distance to threshold),967,1419,0,20.6,14.2,-2.06,"[-3.96, -0.19]",2.75,True
+42,J,W10,gender: F - M (raw),1013,1278,0,19.1,14.8,4.26,"[1.18, 7.24]",4.27,True
+42,J,W10,gender: F - M (equal distance to threshold),1013,1278,0,19.1,14.8,-0.82,"[-2.50, 0.93]",2.44,False
+42,J,W10,disability: Y - N (raw),205,2086,0,14.6,16.9,-2.24,"[-7.20, 2.95]",7.19,False
+42,J,W10,disability: Y - N (equal distance to threshold),205,2086,0,14.6,16.9,-1.28,"[-4.21, 1.69]",4.33,False
+42,J,W10,imd_band: 0-50% (most deprived) - 50-100% (raw),1155,1054,82,17.1,16.6,0.54,"[-2.67, 3.61]",4.41,False
+42,J,W10,imd_band: 0-50% (most deprived) - 50-100% (equal distance to threshold),1155,1054,82,17.1,16.6,-1.97,"[-3.86, -0.23]",2.59,True
+42,J,W10,age_band: 35+ - 0-35 (raw),691,1600,0,20.3,15.1,5.14,"[1.76, 8.82]",5.02,True
+42,J,W10,age_band: 35+ - 0-35 (equal distance to threshold),691,1600,0,20.3,15.1,4.53,"[2.56, 6.56]",2.77,True
+42,J,W10,highest_education: below A level - A level or higher (raw),920,1371,0,21.4,13.5,7.92,"[4.87, 11.07]",4.55,True
+42,J,W10,highest_education: below A level - A level or higher (equal distance to threshold),920,1371,0,21.4,13.5,2.49,"[0.68, 4.32]",2.6,True
+42,J,W15,gender: F - M (raw),973,1239,0,16.3,17.5,-1.17,"[-4.55, 1.91]",4.52,False
+42,J,W15,gender: F - M (equal distance to threshold),973,1239,0,16.3,17.5,-2.9,"[-5.02, -0.96]",2.92,True
+42,J,W15,disability: Y - N (raw),187,2025,0,17.6,16.9,0.71,"[-4.58, 6.47]",7.94,False
+42,J,W15,disability: Y - N (equal distance to threshold),187,2025,0,17.6,16.9,3.47,"[-1.10, 8.22]",6.69,False
+42,J,W15,imd_band: 0-50% (most deprived) - 50-100% (raw),1121,1011,80,16.4,17.8,-1.39,"[-4.54, 1.76]",4.56,False
+42,J,W15,imd_band: 0-50% (most deprived) - 50-100% (equal distance to threshold),1121,1011,80,16.4,17.8,-0.58,"[-2.63, 1.33]",2.89,False
+42,J,W15,age_band: 35+ - 0-35 (raw),674,1538,0,18.4,16.4,2.01,"[-1.21, 5.67]",4.99,False
+42,J,W15,age_band: 35+ - 0-35 (equal distance to threshold),674,1538,0,18.4,16.4,4.12,"[2.04, 6.40]",3.17,True
+42,J,W15,highest_education: below A level - A level or higher (raw),887,1325,0,15.8,17.8,-2.03,"[-5.18, 0.95]",4.48,False
+42,J,W15,highest_education: below A level - A level or higher (equal distance to threshold),887,1325,0,15.8,17.8,0.37,"[-1.65, 2.32]",2.83,False
+43,B,W5,gender: F - M (raw),686,800,0,22.0,19.1,2.89,"[-1.21, 7.13]",6.01,False
+43,B,W5,gender: F - M (equal distance to threshold),686,800,0,22.0,19.1,-1.04,"[-3.60, 1.48]",3.66,False
+43,B,W5,disability: Y - N (raw),124,1362,0,19.4,20.6,-1.2,"[-8.28, 6.17]",10.42,False
+43,B,W5,disability: Y - N (equal distance to threshold),124,1362,0,19.4,20.6,-1.94,"[-5.86, 1.94]",5.75,False
+43,B,W5,imd_band: 0-50% (most deprived) - 50-100% (raw),773,658,55,19.9,20.4,-0.44,"[-4.48, 3.76]",5.98,False
+43,B,W5,imd_band: 0-50% (most deprived) - 50-100% (equal distance to threshold),773,658,55,19.9,20.4,-1.03,"[-3.50, 1.53]",3.69,False
+43,B,W5,age_band: 35+ - 0-35 (raw),435,1051,0,20.2,20.6,-0.32,"[-4.96, 4.29]",6.76,False
+43,B,W5,age_band: 35+ - 0-35 (equal distance to threshold),435,1051,0,20.2,20.6,2.45,"[-0.77, 5.51]",4.57,False
+43,B,W5,highest_education: below A level - A level or higher (raw),637,849,0,22.3,19.1,3.21,"[-1.30, 7.51]",6.11,False
+43,B,W5,highest_education: below A level - A level or higher (equal distance to threshold),637,849,0,22.3,19.1,-2.17,"[-4.62, 0.21]",3.49,False
+43,B,W10,gender: F - M (raw),656,758,0,20.7,17.9,2.79,"[-0.90, 6.82]",5.72,False
+43,B,W10,gender: F - M (equal distance to threshold),656,758,0,20.7,17.9,-1.71,"[-4.06, 0.43]",3.18,False
+43,B,W10,disability: Y - N (raw),118,1296,0,22.0,19.0,3.05,"[-4.89, 11.75]",11.47,False
+43,B,W10,disability: Y - N (equal distance to threshold),118,1296,0,22.0,19.0,1.07,"[-3.51, 5.88]",6.78,False
+43,B,W10,imd_band: 0-50% (most deprived) - 50-100% (raw),731,631,52,20.5,18.1,2.45,"[-1.63, 6.48]",5.95,False
+43,B,W10,imd_band: 0-50% (most deprived) - 50-100% (equal distance to threshold),731,631,52,20.5,18.1,-0.55,"[-2.89, 1.71]",3.2,False
+43,B,W10,age_band: 35+ - 0-35 (raw),419,995,0,16.0,20.6,-4.61,"[-8.93, 0.03]",6.27,False
+43,B,W10,age_band: 35+ - 0-35 (equal distance to threshold),419,995,0,16.0,20.6,-2.92,"[-5.71, -0.29]",3.82,True
+43,B,W10,highest_education: below A level - A level or higher (raw),600,814,0,20.3,18.4,1.91,"[-2.11, 5.70]",5.7,False
+43,B,W10,highest_education: below A level - A level or higher (equal distance to threshold),600,814,0,20.3,18.4,-1.78,"[-3.92, 0.40]",3.12,False
+43,B,W15,gender: F - M (raw),635,730,0,21.7,16.3,5.43,"[1.39, 9.40]",6.02,True
+43,B,W15,gender: F - M (equal distance to threshold),635,730,0,21.7,16.3,-0.34,"[-2.75, 2.14]",3.47,False
+43,B,W15,disability: Y - N (raw),113,1252,0,19.5,18.8,0.7,"[-6.65, 8.56]",11.13,False
+43,B,W15,disability: Y - N (equal distance to threshold),113,1252,0,19.5,18.8,-0.51,"[-4.42, 3.66]",6.01,False
+43,B,W15,imd_band: 0-50% (most deprived) - 50-100% (raw),705,609,51,18.4,19.7,-1.26,"[-5.49, 3.14]",6.1,False
+43,B,W15,imd_band: 0-50% (most deprived) - 50-100% (equal distance to threshold),705,609,51,18.4,19.7,-2.94,"[-5.44, -0.34]",3.7,True
+43,B,W15,age_band: 35+ - 0-35 (raw),400,965,0,19.2,18.7,0.6,"[-3.91, 5.32]",6.65,False
+43,B,W15,age_band: 35+ - 0-35 (equal distance to threshold),400,965,0,19.2,18.7,1.28,"[-1.73, 4.21]",4.25,False
+43,B,W15,highest_education: below A level - A level or higher (raw),577,788,0,21.5,16.9,4.61,"[0.40, 8.66]",6.13,True
+43,B,W15,highest_education: below A level - A level or higher (equal distance to threshold),577,788,0,21.5,16.9,0.6,"[-2.19, 3.14]",3.73,False
+43,J,W5,gender: F - M (raw),1083,1326,0,19.5,15.5,3.95,"[0.96, 7.12]",4.42,True
+43,J,W5,gender: F - M (equal distance to threshold),1083,1326,0,19.5,15.5,-1.12,"[-3.08, 0.78]",2.77,False
+43,J,W5,disability: Y - N (raw),235,2174,0,18.3,17.2,1.09,"[-3.96, 6.44]",7.58,False
+43,J,W5,disability: Y - N (equal distance to threshold),235,2174,0,18.3,17.2,2.51,"[-1.24, 6.29]",5.56,False
+43,J,W5,imd_band: 0-50% (most deprived) - 50-100% (raw),1217,1108,84,18.3,16.3,1.99,"[-1.30, 5.14]",4.6,False
+43,J,W5,imd_band: 0-50% (most deprived) - 50-100% (equal distance to threshold),1217,1108,84,18.3,16.3,0.12,"[-1.85, 2.12]",2.89,False
+43,J,W5,age_band: 35+ - 0-35 (raw),697,1712,0,16.4,17.7,-1.34,"[-4.62, 1.84]",4.69,False
+43,J,W5,age_band: 35+ - 0-35 (equal distance to threshold),697,1712,0,16.4,17.7,0.49,"[-1.79, 2.74]",3.17,False
+43,J,W5,highest_education: below A level - A level or higher (raw),973,1436,0,18.4,16.6,1.82,"[-1.35, 4.81]",4.42,False
+43,J,W5,highest_education: below A level - A level or higher (equal distance to threshold),973,1436,0,18.4,16.6,-1.58,"[-3.43, 0.20]",2.66,False
+43,J,W10,gender: F - M (raw),1035,1270,0,21.0,18.0,3.01,"[0.03, 6.28]",4.62,True
+43,J,W10,gender: F - M (equal distance to threshold),1035,1270,0,21.0,18.0,-1.91,"[-3.72, -0.06]",2.71,True
+43,J,W10,disability: Y - N (raw),221,2084,0,17.2,19.5,-2.34,"[-7.38, 2.56]",7.04,False
+43,J,W10,disability: Y - N (equal distance to threshold),221,2084,0,17.2,19.5,1.78,"[-1.37, 5.04]",4.65,False
+43,J,W10,imd_band: 0-50% (most deprived) - 50-100% (raw),1156,1066,83,21.0,18.0,3.01,"[-0.45, 6.35]",4.72,False
+43,J,W10,imd_band: 0-50% (most deprived) - 50-100% (equal distance to threshold),1156,1066,83,21.0,18.0,0.31,"[-1.52, 2.19]",2.72,False
+43,J,W10,age_band: 35+ - 0-35 (raw),664,1641,0,20.6,18.8,1.86,"[-1.59, 5.74]",5.2,False
+43,J,W10,age_band: 35+ - 0-35 (equal distance to threshold),664,1641,0,20.6,18.8,2.2,"[0.12, 4.08]",2.82,True
+43,J,W10,highest_education: below A level - A level or higher (raw),922,1383,0,20.7,18.4,2.35,"[-1.00, 5.35]",4.52,False
+43,J,W10,highest_education: below A level - A level or higher (equal distance to threshold),922,1383,0,20.7,18.4,-1.52,"[-3.38, 0.29]",2.61,False
+43,J,W15,gender: F - M (raw),1005,1231,0,15.3,13.8,1.51,"[-1.67, 4.60]",4.31,False
+43,J,W15,gender: F - M (equal distance to threshold),1005,1231,0,15.3,13.8,-1.61,"[-3.48, 0.19]",2.71,False
+43,J,W15,disability: Y - N (raw),210,2026,0,16.2,14.3,1.88,"[-3.54, 6.97]",7.54,False
+43,J,W15,disability: Y - N (equal distance to threshold),210,2026,0,16.2,14.3,2.66,"[-1.08, 5.97]",5.14,False
+43,J,W15,imd_band: 0-50% (most deprived) - 50-100% (raw),1116,1039,81,15.3,13.8,1.56,"[-1.31, 4.44]",4.28,False
+43,J,W15,imd_band: 0-50% (most deprived) - 50-100% (equal distance to threshold),1116,1039,81,15.3,13.8,0.92,"[-0.95, 2.70]",2.63,False
+43,J,W15,age_band: 35+ - 0-35 (raw),644,1592,0,15.7,14.0,1.68,"[-1.48, 4.97]",4.69,False
+43,J,W15,age_band: 35+ - 0-35 (equal distance to threshold),644,1592,0,15.7,14.0,2.06,"[0.06, 4.26]",2.94,True
+43,J,W15,highest_education: below A level - A level or higher (raw),886,1350,0,13.1,15.4,-2.31,"[-5.47, 0.42]",4.25,False
+43,J,W15,highest_education: below A level - A level or higher (equal distance to threshold),886,1350,0,13.1,15.4,-0.93,"[-2.79, 1.05]",2.74,False

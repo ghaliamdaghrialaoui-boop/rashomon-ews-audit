@@ -1,0 +1,35 @@
+Presentation,Horizon,comparison,estimate,CI95,significant
+B,W5,U - margin (dAURC x100),5.328,"[3.606, 6.876]",True
+B,W5,margin+U - margin (dAURC x100),0.844,"[0.356, 1.324]",True
+B,W5,"extra error at equal margin, high vs low U (pts)",,"[nan, nan]",False
+B,W10,U - margin (dAURC x100),12.208,"[10.399, 13.993]",True
+B,W10,margin+U - margin (dAURC x100),1.091,"[0.843, 1.368]",True
+B,W10,T - margin (dAURC x100),4.332,"[3.321, 5.359]",True
+B,W10,margin+T - margin (dAURC x100),-0.396,"[-0.907, 0.201]",False
+B,W10,margin+U+T - margin (dAURC x100),-0.261,"[-0.766, 0.312]",False
+B,W10,"extra error at equal margin, high vs low U (pts)",-3.6,"[-5.87, -1.21]",True
+B,W10,"extra error at equal margin, high vs low T (pts)",-1.7,"[-4.16, 0.91]",False
+B,W15,U - margin (dAURC x100),0.923,"[0.616, 1.203]",True
+B,W15,margin+U - margin (dAURC x100),0.885,"[0.206, 1.523]",True
+B,W15,T - margin (dAURC x100),6.698,"[5.257, 8.090]",True
+B,W15,margin+T - margin (dAURC x100),1.86,"[1.261, 2.404]",True
+B,W15,margin+U+T - margin (dAURC x100),1.992,"[1.202, 2.725]",True
+B,W15,"extra error at equal margin, high vs low U (pts)",-3.35,"[-5.66, -0.64]",True
+B,W15,"extra error at equal margin, high vs low T (pts)",4.06,"[1.40, 6.65]",True
+J,W5,U - margin (dAURC x100),-1.852,"[-3.133, -0.655]",True
+J,W5,margin+U - margin (dAURC x100),-4.893,"[-5.587, -4.242]",True
+J,W5,"extra error at equal margin, high vs low U (pts)",10.18,"[7.96, 11.96]",True
+J,W10,U - margin (dAURC x100),1.07,"[0.450, 1.746]",True
+J,W10,margin+U - margin (dAURC x100),-0.097,"[-0.217, 0.036]",False
+J,W10,T - margin (dAURC x100),10.471,"[9.395, 11.604]",True
+J,W10,margin+T - margin (dAURC x100),-0.527,"[-0.901, -0.135]",True
+J,W10,margin+U+T - margin (dAURC x100),-0.638,"[-1.046, -0.225]",True
+J,W10,"extra error at equal margin, high vs low U (pts)",5.74,"[3.83, 7.52]",True
+J,W10,"extra error at equal margin, high vs low T (pts)",-6.16,"[-7.93, -4.18]",True
+J,W15,U - margin (dAURC x100),-1.716,"[-2.223, -1.184]",True
+J,W15,margin+U - margin (dAURC x100),-1.451,"[-1.668, -1.213]",True
+J,W15,T - margin (dAURC x100),4.285,"[3.415, 5.148]",True
+J,W15,margin+T - margin (dAURC x100),0.135,"[-0.083, 0.336]",False
+J,W15,margin+U+T - margin (dAURC x100),-1.387,"[-1.638, -1.132]",True
+J,W15,"extra error at equal margin, high vs low U (pts)",14.35,"[12.37, 16.16]",True
+J,W15,"extra error at equal margin, high vs low T (pts)",4.25,"[2.32, 6.18]",True

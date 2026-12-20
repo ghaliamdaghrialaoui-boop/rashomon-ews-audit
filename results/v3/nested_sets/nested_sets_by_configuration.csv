@@ -1,0 +1,97 @@
+split,Presentation,Horizon,variant,criterion,reference,tolerance,cutoff,size,contains_R,contained_in_R,models_added_vs_R,models_dropped_vs_R,ambiguity_%,CI95,ambiguity_3models_%,diff_vs_R_pts,diff_CI95,students_less_ambiguous_than_R,lower_bound_guaranteed
+42,B,W5,"R (main, val AUC, eps 0.01)",val AUC,best family,0.01,0.7766,5,True,True,-,-,19.2,"[17.2, 21.3]",13.8,0.0,"[0.0, 0.0]",0,True
+42,B,W5,R eps 0.005,val AUC,best family,0.005,0.7816,4,False,True,-,Transformer,17.5,"[15.7, 19.6]",14.3,-1.7,"[-2.3, -1.1]",25,False
+42,B,W5,R eps 0.02,val AUC,best family,0.02,0.7666,5,True,True,-,-,19.2,"[17.2, 21.3]",13.8,0.0,"[0.0, 0.0]",0,True
+42,B,W5,R on test AUC,test AUC,best family (test),0.01,0.8121,5,True,True,-,-,19.2,"[17.2, 21.3]",13.8,0.0,"[0.0, 0.0]",0,True
+42,B,W5,"R on val Brier, delta 0.0025",val Brier,best family,0.0025,0.1892,4,False,True,-,Transformer,17.5,"[15.7, 19.6]",14.3,-1.7,"[-2.3, -1.1]",25,False
+42,B,W5,"R on val Brier, delta 0.005",val Brier,best family,0.005,0.1917,5,True,True,-,-,19.2,"[17.2, 21.3]",13.8,0.0,"[0.0, 0.0]",0,True
+42,B,W5,R+ re-referenced (as in v1),val AUC,best of 14,0.01,0.7766,13,True,False,"GRU-Only_seed43,GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46",-,25.2,"[23.0, 27.3]",13.3,6.0,"[4.8, 7.1]",0,True
+42,B,W5,R+ fixed cutoff (nested),val AUC,best family (fixed),0.01,0.7766,13,True,False,"GRU-Only_seed43,GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46",-,25.2,"[23.0, 27.3]",13.3,6.0,"[4.8, 7.1]",0,True
+42,B,W10,"R (main, val AUC, eps 0.01)",val AUC,best family,0.01,0.8432,5,True,True,-,-,17.4,"[15.5, 19.3]",12.4,0.0,"[0.0, 0.0]",0,True
+42,B,W10,R eps 0.005,val AUC,best family,0.005,0.8482,3,False,True,-,"CNN2D-LSTM,XGBoost",9.5,"[8.1, 11.0]",9.5,-7.9,"[-9.3, -6.5]",112,False
+42,B,W10,R eps 0.02,val AUC,best family,0.02,0.8332,5,True,True,-,-,17.4,"[15.5, 19.3]",12.4,0.0,"[0.0, 0.0]",0,True
+42,B,W10,R on test AUC,test AUC,best family (test),0.01,0.8511,6,True,False,LogReg,-,19.4,"[17.4, 21.4]",12.9,2.0,"[1.3, 2.7]",0,True
+42,B,W10,"R on val Brier, delta 0.0025",val Brier,best family,0.0025,0.156,5,True,True,-,-,17.4,"[15.5, 19.3]",12.4,0.0,"[0.0, 0.0]",0,True
+42,B,W10,"R on val Brier, delta 0.005",val Brier,best family,0.005,0.1585,5,True,True,-,-,17.4,"[15.5, 19.3]",12.4,0.0,"[0.0, 0.0]",0,True
+42,B,W10,R+ re-referenced (as in v1),val AUC,best of 14,0.01,0.8443,13,True,False,"GRU-Only_seed43,GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46",-,21.7,"[19.6, 23.7]",11.6,4.3,"[3.4, 5.4]",0,True
+42,B,W10,R+ fixed cutoff (nested),val AUC,best family (fixed),0.01,0.8432,13,True,False,"GRU-Only_seed43,GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46",-,21.7,"[19.6, 23.7]",11.6,4.3,"[3.4, 5.4]",0,True
+42,B,W15,"R (main, val AUC, eps 0.01)",val AUC,best family,0.01,0.8766,5,True,True,-,-,15.7,"[13.7, 17.7]",11.4,0.0,"[0.0, 0.0]",0,True
+42,B,W15,R eps 0.005,val AUC,best family,0.005,0.8816,4,False,True,-,XGBoost,11.7,"[10.1, 13.4]",9.7,-4.0,"[-5.1, -3.0]",54,False
+42,B,W15,R eps 0.02,val AUC,best family,0.02,0.8666,6,True,False,LogReg,-,18.0,"[16.0, 20.1]",12.2,2.3,"[1.6, 3.1]",0,True
+42,B,W15,R on test AUC,test AUC,best family (test),0.01,0.8881,6,True,False,LogReg,-,18.0,"[16.0, 20.1]",12.2,2.3,"[1.6, 3.1]",0,True
+42,B,W15,"R on val Brier, delta 0.0025",val Brier,best family,0.0025,0.1328,2,False,True,-,"BiGRU-Attention,Transformer,XGBoost",5.9,"[4.6, 7.2]",,-9.8,"[-11.4, -8.3]",134,False
+42,B,W15,"R on val Brier, delta 0.005",val Brier,best family,0.005,0.1353,5,True,True,-,-,15.7,"[13.7, 17.7]",11.4,0.0,"[0.0, 0.0]",0,True
+42,B,W15,R+ re-referenced (as in v1),val AUC,best of 14,0.01,0.8793,12,True,False,"GRU-Only_seed43,GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed45,XGBoost_seed46",-,19.4,"[17.2, 21.4]",10.7,3.7,"[2.7, 4.7]",0,True
+42,B,W15,R+ fixed cutoff (nested),val AUC,best family (fixed),0.01,0.8766,13,True,False,"GRU-Only_seed43,GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46",-,19.5,"[17.4, 21.6]",10.7,3.8,"[2.8, 4.9]",0,True
+42,J,W5,"R (main, val AUC, eps 0.01)",val AUC,best family,0.01,0.7743,5,True,True,-,-,16.8,"[15.3, 18.2]",12.1,0.0,"[0.0, 0.0]",0,True
+42,J,W5,R eps 0.005,val AUC,best family,0.005,0.7793,4,False,True,-,XGBoost,11.8,"[10.6, 13.1]",9.8,-4.9,"[-5.8, -4.1]",118,False
+42,J,W5,R eps 0.02,val AUC,best family,0.02,0.7643,5,True,True,-,-,16.8,"[15.3, 18.2]",12.1,0.0,"[0.0, 0.0]",0,True
+42,J,W5,R on test AUC,test AUC,best family (test),0.01,0.7673,5,True,True,-,-,16.8,"[15.3, 18.2]",12.1,0.0,"[0.0, 0.0]",0,True
+42,J,W5,"R on val Brier, delta 0.0025",val Brier,best family,0.0025,0.1893,4,False,True,-,XGBoost,11.8,"[10.6, 13.1]",9.8,-4.9,"[-5.8, -4.1]",118,False
+42,J,W5,"R on val Brier, delta 0.005",val Brier,best family,0.005,0.1918,5,True,True,-,-,16.8,"[15.3, 18.2]",12.1,0.0,"[0.0, 0.0]",0,True
+42,J,W5,R+ re-referenced (as in v1),val AUC,best of 14,0.01,0.7743,13,True,False,"GRU-Only_seed43,GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46",-,24.1,"[22.4, 25.8]",12.9,7.3,"[6.3, 8.4]",0,True
+42,J,W5,R+ fixed cutoff (nested),val AUC,best family (fixed),0.01,0.7743,13,True,False,"GRU-Only_seed43,GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46",-,24.1,"[22.4, 25.8]",12.9,7.3,"[6.3, 8.4]",0,True
+42,J,W10,"R (main, val AUC, eps 0.01)",val AUC,best family,0.01,0.8405,5,True,True,-,-,16.7,"[15.3, 18.3]",12.0,0.0,"[0.0, 0.0]",0,True
+42,J,W10,R eps 0.005,val AUC,best family,0.005,0.8455,2,False,True,-,"BiGRU-Attention,GRU-Only,Transformer",8.2,"[7.2, 9.3]",,-8.5,"[-9.7, -7.3]",194,False
+42,J,W10,R eps 0.02,val AUC,best family,0.02,0.8305,6,True,False,LogReg,-,19.4,"[17.9, 21.0]",12.9,2.7,"[2.1, 3.4]",0,True
+42,J,W10,R on test AUC,test AUC,best family (test),0.01,0.8337,6,True,False,LogReg,-,19.4,"[17.9, 21.0]",12.9,2.7,"[2.1, 3.4]",0,True
+42,J,W10,"R on val Brier, delta 0.0025",val Brier,best family,0.0025,0.1549,3,False,True,-,"CNN2D-LSTM,GRU-Only",12.7,"[11.5, 14.0]",12.7,-3.9,"[-4.8, -3.2]",90,False
+42,J,W10,"R on val Brier, delta 0.005",val Brier,best family,0.005,0.1574,5,True,True,-,-,16.7,"[15.3, 18.3]",12.0,0.0,"[0.0, 0.0]",0,True
+42,J,W10,R+ re-referenced (as in v1),val AUC,best of 14,0.01,0.8419,13,True,False,"GRU-Only_seed43,GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46",-,22.1,"[20.6, 23.7]",11.6,5.5,"[4.6, 6.3]",0,True
+42,J,W10,R+ fixed cutoff (nested),val AUC,best family (fixed),0.01,0.8405,13,True,False,"GRU-Only_seed43,GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46",-,22.1,"[20.6, 23.7]",11.6,5.5,"[4.6, 6.3]",0,True
+42,J,W15,"R (main, val AUC, eps 0.01)",val AUC,best family,0.01,0.8678,5,True,True,-,-,17.0,"[15.6, 18.6]",12.4,0.0,"[0.0, 0.0]",0,True
+42,J,W15,R eps 0.005,val AUC,best family,0.005,0.8728,2,False,True,-,"GRU-Only,Transformer,XGBoost",8.6,"[7.4, 9.8]",,-8.4,"[-9.6, -7.3]",186,False
+42,J,W15,R eps 0.02,val AUC,best family,0.02,0.8578,6,True,False,LogReg,-,19.4,"[17.8, 21.2]",13.2,2.4,"[1.8, 3.1]",0,True
+42,J,W15,R on test AUC,test AUC,best family (test),0.01,0.8632,6,True,False,LogReg,-,19.4,"[17.8, 21.2]",13.2,2.4,"[1.8, 3.1]",0,True
+42,J,W15,"R on val Brier, delta 0.0025",val Brier,best family,0.0025,0.1406,1,False,True,-,"BiGRU-Attention,CNN2D-LSTM,GRU-Only,Transformer",0.0,"[0.0, 0.0]",,-17.0,"[-18.6, -15.6]",376,False
+42,J,W15,"R on val Brier, delta 0.005",val Brier,best family,0.005,0.1431,2,False,True,-,"BiGRU-Attention,GRU-Only,Transformer",9.4,"[8.3, 10.6]",,-7.5,"[-8.7, -6.5]",167,False
+42,J,W15,R+ re-referenced (as in v1),val AUC,best of 14,0.01,0.8695,13,True,False,"GRU-Only_seed43,GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46",-,21.8,"[20.2, 23.6]",11.4,4.8,"[4.0, 5.7]",0,True
+42,J,W15,R+ fixed cutoff (nested),val AUC,best family (fixed),0.01,0.8678,13,True,False,"GRU-Only_seed43,GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46",-,21.8,"[20.2, 23.6]",11.4,4.8,"[4.0, 5.7]",0,True
+43,B,W5,"R (main, val AUC, eps 0.01)",val AUC,best family,0.01,0.7894,5,True,True,-,-,20.5,"[18.4, 22.5]",14.5,0.0,"[0.0, 0.0]",0,True
+43,B,W5,R eps 0.005,val AUC,best family,0.005,0.7944,2,False,True,-,"BiGRU-Attention,CNN2D-LSTM,Transformer",11.2,"[9.5, 12.8]",,-9.2,"[-10.7, -7.8]",137,False
+43,B,W5,R eps 0.02,val AUC,best family,0.02,0.7794,5,True,True,-,-,20.5,"[18.4, 22.5]",14.5,0.0,"[0.0, 0.0]",0,True
+43,B,W5,R on test AUC,test AUC,best family (test),0.01,0.7719,4,False,True,-,Transformer,18.1,"[16.0, 20.1]",14.8,-2.4,"[-3.2, -1.6]",35,False
+43,B,W5,"R on val Brier, delta 0.0025",val Brier,best family,0.0025,0.1846,3,False,True,-,"CNN2D-LSTM,Transformer",14.2,"[12.4, 16.0]",14.2,-6.3,"[-7.4, -5.0]",93,False
+43,B,W5,"R on val Brier, delta 0.005",val Brier,best family,0.005,0.1871,4,False,True,-,Transformer,18.1,"[16.0, 20.1]",14.8,-2.4,"[-3.2, -1.6]",35,False
+43,B,W5,R+ re-referenced (as in v1),val AUC,best of 14,0.01,0.794,9,False,False,"GRU-Only_seed43,GRU-Only_seed44,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46","CNN2D-LSTM,Transformer",21.0,"[19.0, 23.2]",12.8,0.5,"[-0.9, 2.1]",59,False
+43,B,W5,R+ fixed cutoff (nested),val AUC,best family (fixed),0.01,0.7894,13,True,False,"GRU-Only_seed43,GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46",-,26.7,"[24.4, 29.0]",14.1,6.3,"[5.0, 7.5]",0,True
+43,B,W10,"R (main, val AUC, eps 0.01)",val AUC,best family,0.01,0.8423,5,True,True,-,-,19.2,"[17.2, 21.3]",14.0,0.0,"[0.0, 0.0]",0,True
+43,B,W10,R eps 0.005,val AUC,best family,0.005,0.8473,4,False,True,-,Transformer,17.7,"[15.7, 19.7]",14.4,-1.6,"[-2.3, -1.0]",22,False
+43,B,W10,R eps 0.02,val AUC,best family,0.02,0.8323,6,True,False,LogReg,-,21.3,"[19.3, 23.5]",14.2,2.1,"[1.3, 2.8]",0,True
+43,B,W10,R on test AUC,test AUC,best family (test),0.01,0.8141,6,True,False,LogReg,-,21.3,"[19.3, 23.5]",14.2,2.1,"[1.3, 2.8]",0,True
+43,B,W10,"R on val Brier, delta 0.0025",val Brier,best family,0.0025,0.1554,3,False,True,-,"CNN2D-LSTM,Transformer",11.2,"[9.6, 12.8]",11.2,-8.1,"[-9.4, -6.8]",114,False
+43,B,W10,"R on val Brier, delta 0.005",val Brier,best family,0.005,0.1579,3,False,True,-,"CNN2D-LSTM,Transformer",11.2,"[9.6, 12.8]",11.2,-8.1,"[-9.4, -6.8]",114,False
+43,B,W10,R+ re-referenced (as in v1),val AUC,best of 14,0.01,0.8426,13,True,False,"GRU-Only_seed43,GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46",-,23.6,"[21.5, 25.8]",12.3,4.4,"[3.4, 5.4]",0,True
+43,B,W10,R+ fixed cutoff (nested),val AUC,best family (fixed),0.01,0.8423,13,True,False,"GRU-Only_seed43,GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46",-,23.6,"[21.5, 25.8]",12.3,4.4,"[3.4, 5.4]",0,True
+43,B,W15,"R (main, val AUC, eps 0.01)",val AUC,best family,0.01,0.8804,6,True,True,-,-,18.8,"[16.8, 21.0]",12.4,0.0,"[0.0, 0.0]",0,True
+43,B,W15,R eps 0.005,val AUC,best family,0.005,0.8854,5,False,True,-,LogReg,17.0,"[15.0, 19.1]",12.2,-1.8,"[-2.6, -1.2]",25,False
+43,B,W15,R eps 0.02,val AUC,best family,0.02,0.8704,6,True,True,-,-,18.8,"[16.8, 21.0]",12.4,0.0,"[0.0, 0.0]",0,True
+43,B,W15,R on test AUC,test AUC,best family (test),0.01,0.8692,5,False,True,-,XGBoost,16.5,"[14.5, 18.5]",11.6,-2.3,"[-3.2, -1.6]",32,False
+43,B,W15,"R on val Brier, delta 0.0025",val Brier,best family,0.0025,0.1311,4,False,True,-,"BiGRU-Attention,CNN2D-LSTM",14.9,"[13.1, 16.8]",12.3,-4.0,"[-5.0, -2.9]",54,False
+43,B,W15,"R on val Brier, delta 0.005",val Brier,best family,0.005,0.1336,6,True,True,-,-,18.8,"[16.8, 21.0]",12.4,0.0,"[0.0, 0.0]",0,True
+43,B,W15,R+ re-referenced (as in v1),val AUC,best of 14,0.01,0.8832,14,True,False,"GRU-Only_seed43,GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46",-,21.9,"[19.7, 24.1]",11.0,3.1,"[2.1, 4.0]",0,True
+43,B,W15,R+ fixed cutoff (nested),val AUC,best family (fixed),0.01,0.8804,14,True,False,"GRU-Only_seed43,GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46",-,21.9,"[19.7, 24.1]",11.0,3.1,"[2.1, 4.0]",0,True
+43,J,W5,"R (main, val AUC, eps 0.01)",val AUC,best family,0.01,0.7594,5,True,True,-,-,17.3,"[15.9, 18.9]",12.4,0.0,"[0.0, 0.0]",0,True
+43,J,W5,R eps 0.005,val AUC,best family,0.005,0.7644,5,True,True,-,-,17.3,"[15.9, 18.9]",12.4,0.0,"[0.0, 0.0]",0,True
+43,J,W5,R eps 0.02,val AUC,best family,0.02,0.7494,5,True,True,-,-,17.3,"[15.9, 18.9]",12.4,0.0,"[0.0, 0.0]",0,True
+43,J,W5,R on test AUC,test AUC,best family (test),0.01,0.7668,5,True,True,-,-,17.3,"[15.9, 18.9]",12.4,0.0,"[0.0, 0.0]",0,True
+43,J,W5,"R on val Brier, delta 0.0025",val Brier,best family,0.0025,0.1949,4,False,True,-,Transformer,15.6,"[14.2, 17.0]",12.6,-1.7,"[-2.3, -1.3]",42,False
+43,J,W5,"R on val Brier, delta 0.005",val Brier,best family,0.005,0.1974,5,True,True,-,-,17.3,"[15.9, 18.9]",12.4,0.0,"[0.0, 0.0]",0,True
+43,J,W5,R+ re-referenced (as in v1),val AUC,best of 14,0.01,0.7594,13,True,False,"GRU-Only_seed43,GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46",-,23.7,"[22.0, 25.4]",12.6,6.4,"[5.4, 7.3]",0,True
+43,J,W5,R+ fixed cutoff (nested),val AUC,best family (fixed),0.01,0.7594,13,True,False,"GRU-Only_seed43,GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46",-,23.7,"[22.0, 25.4]",12.6,6.4,"[5.4, 7.3]",0,True
+43,J,W10,"R (main, val AUC, eps 0.01)",val AUC,best family,0.01,0.8334,5,True,True,-,-,19.3,"[17.7, 21.0]",14.0,0.0,"[0.0, 0.0]",0,True
+43,J,W10,R eps 0.005,val AUC,best family,0.005,0.8384,4,False,True,-,Transformer,16.3,"[14.8, 17.9]",13.4,-3.0,"[-3.8, -2.3]",69,False
+43,J,W10,R eps 0.02,val AUC,best family,0.02,0.8234,6,True,False,LogReg,-,22.0,"[20.4, 23.8]",14.8,2.7,"[2.1, 3.4]",0,True
+43,J,W10,R on test AUC,test AUC,best family (test),0.01,0.8291,6,True,False,LogReg,-,22.0,"[20.4, 23.8]",14.8,2.7,"[2.1, 3.4]",0,True
+43,J,W10,"R on val Brier, delta 0.0025",val Brier,best family,0.0025,0.1558,2,False,True,-,"BiGRU-Attention,CNN2D-LSTM,GRU-Only",9.1,"[7.9, 10.3]",,-10.2,"[-11.5, -9.0]",235,False
+43,J,W10,"R on val Brier, delta 0.005",val Brier,best family,0.005,0.1583,3,False,True,-,"BiGRU-Attention,CNN2D-LSTM",14.3,"[12.8, 15.8]",14.3,-5.0,"[-5.9, -4.2]",115,False
+43,J,W10,R+ re-referenced (as in v1),val AUC,best of 14,0.01,0.8337,13,True,False,"GRU-Only_seed43,GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46",-,23.9,"[22.2, 25.8]",12.8,4.6,"[3.8, 5.6]",0,True
+43,J,W10,R+ fixed cutoff (nested),val AUC,best family (fixed),0.01,0.8334,13,True,False,"GRU-Only_seed43,GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46",-,23.9,"[22.2, 25.8]",12.8,4.6,"[3.8, 5.6]",0,True
+43,J,W15,"R (main, val AUC, eps 0.01)",val AUC,best family,0.01,0.8654,3,True,True,-,-,14.5,"[13.0, 16.0]",14.5,0.0,"[0.0, 0.0]",0,True
+43,J,W15,R eps 0.005,val AUC,best family,0.005,0.8704,1,False,True,-,"Transformer,XGBoost",0.0,"[0.0, 0.0]",,-14.5,"[-16.0, -13.0]",324,False
+43,J,W15,R eps 0.02,val AUC,best family,0.02,0.8554,6,True,False,"BiGRU-Attention,GRU-Only,LogReg",-,20.1,"[18.4, 21.8]",13.6,5.6,"[4.7, 6.5]",0,True
+43,J,W15,R on test AUC,test AUC,best family (test),0.01,0.8551,6,True,False,"BiGRU-Attention,GRU-Only,LogReg",-,20.1,"[18.4, 21.8]",13.6,5.6,"[4.7, 6.5]",0,True
+43,J,W15,"R on val Brier, delta 0.0025",val Brier,best family,0.0025,0.1377,1,False,True,-,"Transformer,XGBoost",0.0,"[0.0, 0.0]",,-14.5,"[-16.0, -13.0]",324,False
+43,J,W15,"R on val Brier, delta 0.005",val Brier,best family,0.005,0.1402,2,False,True,-,Transformer,9.3,"[8.1, 10.5]",,-5.2,"[-6.1, -4.3]",117,False
+43,J,W15,R+ re-referenced (as in v1),val AUC,best of 14,0.01,0.8654,10,True,False,"GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46",-,22.0,"[20.2, 23.7]",12.5,7.5,"[6.5, 8.6]",0,True
+43,J,W15,R+ fixed cutoff (nested),val AUC,best family (fixed),0.01,0.8654,10,True,False,"GRU-Only_seed44,GRU-Only_seed45,GRU-Only_seed46,XGBoost_seed43,XGBoost_seed44,XGBoost_seed45,XGBoost_seed46",-,22.0,"[20.2, 23.7]",12.5,7.5,"[6.5, 8.6]",0,True

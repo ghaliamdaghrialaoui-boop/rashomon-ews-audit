@@ -1,0 +1,9 @@
+variant,configs,size_min,size_max,configs_containing_R,configs_contained_in_R,ambiguity_min,ambiguity_max,amb3_min,amb3_max,diff_vs_R_mean,configs_with_students_less_ambiguous
+"R (main, val AUC, eps 0.01)",12,3,6,12,12,14.5,20.5,11.4,14.5,0.0,0
+R eps 0.005,12,1,5,1,12,0.0,17.7,9.5,14.4,-5.458333333333333,11
+R eps 0.02,12,5,6,12,6,16.8,22.0,12.1,14.8,1.4833333333333334,0
+R on test AUC,12,4,6,10,5,16.5,22.0,11.6,14.8,1.2583333333333333,2
+"R on val Brier, delta 0.0025",12,1,5,1,12,0.0,17.5,9.8,14.3,-6.841666666666666,11
+"R on val Brier, delta 0.005",12,2,6,7,12,9.3,19.2,11.2,14.8,-2.35,5
+R+ re-referenced (as in v1),12,9,14,11,0,19.4,25.2,10.7,13.3,4.841666666666667,1
+R+ fixed cutoff (nested),12,10,14,12,0,19.5,26.7,10.7,14.1,5.333333333333333,0
