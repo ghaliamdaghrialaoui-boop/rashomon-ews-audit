@@ -1,0 +1,6 @@
+data/oulad/
+__pycache__/
+*.pyc
+results/**/models/
+results/**/*.keras
+results/**/*.joblib
