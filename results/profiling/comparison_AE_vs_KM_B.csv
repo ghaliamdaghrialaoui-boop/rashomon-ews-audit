@@ -1,0 +1,37 @@
+Representation,week,NMI_profile_outcome,AUC_profile_risk,change_rate_next_week
+Autoencoder+KMeans,3,0.053,0.662,0.1904
+Autoencoder+KMeans,4,0.0239,0.5939,0.0863
+Autoencoder+KMeans,5,0.0377,0.6062,0.0332
+Autoencoder+KMeans,6,0.0342,0.6014,0.0302
+Autoencoder+KMeans,7,0.038,0.6092,0.0291
+Autoencoder+KMeans,8,0.0334,0.6039,0.0203
+Autoencoder+KMeans,9,0.0326,0.6043,0.0212
+Autoencoder+KMeans,10,0.0352,0.605,0.0085
+Autoencoder+KMeans,11,0.0375,0.6095,0.0065
+Autoencoder+KMeans,12,0.0397,0.6106,0.0065
+Autoencoder+KMeans,13,0.0396,0.6084,0.0044
+Autoencoder+KMeans,14,0.0406,0.6074,0.0037
+Autoencoder+KMeans,15,0.0408,0.6076,0.0029
+Autoencoder+KMeans,16,0.0411,0.6067,0.0015
+Autoencoder+KMeans,17,0.0411,0.6073,0.0007
+Autoencoder+KMeans,18,0.0426,0.6097,0.0068
+Autoencoder+KMeans,19,0.0436,0.6133,0.003
+Autoencoder+KMeans,20,0.0431,0.6128,
+KMeans classique,3,0.0643,0.6668,0.2624
+KMeans classique,4,0.0545,0.6546,0.2462
+KMeans classique,5,0.0566,0.6561,0.2095
+KMeans classique,6,0.0783,0.6818,0.2181
+KMeans classique,7,0.0699,0.6739,0.2223
+KMeans classique,8,0.0759,0.6808,0.2607
+KMeans classique,9,0.0933,0.7008,0.2498
+KMeans classique,10,0.0923,0.7012,0.2521
+KMeans classique,11,0.0937,0.7025,0.2201
+KMeans classique,12,0.1114,0.7205,0.2563
+KMeans classique,13,0.1112,0.7225,0.2238
+KMeans classique,14,0.1081,0.7191,0.2032
+KMeans classique,15,0.1213,0.7311,0.1969
+KMeans classique,16,0.1281,0.7364,0.2321
+KMeans classique,17,0.1552,0.7607,0.2403
+KMeans classique,18,0.1468,0.7565,0.2282
+KMeans classique,19,0.1429,0.7572,0.2325
+KMeans classique,20,0.157,0.7655,

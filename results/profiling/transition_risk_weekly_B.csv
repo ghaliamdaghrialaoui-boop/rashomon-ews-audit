@@ -1,0 +1,13 @@
+split,from,to,type,n_student_weeks,n_students,fail_rate_transition,fail_rate_stay_same_profile,lift_vs_stay
+train,P0,P1,degradation,576,447,0.3611,0.3767,0.9586
+train,P0,P2,degradation,579,547,0.5786,0.3767,1.5359
+train,P1,P0,amelioration,268,223,0.3321,0.4129,0.8042
+train,P1,P2,degradation,5,5,0.6,0.4129,1.4531
+train,P2,P0,amelioration,1712,1468,0.5432,0.6852,0.7928
+train,P2,P1,amelioration,205,203,0.6976,0.6852,1.018
+test,P0,P1,degradation,110,83,0.4,0.363,1.1019
+test,P0,P2,degradation,114,107,0.5789,0.363,1.5948
+test,P1,P0,amelioration,59,49,0.3559,0.4063,0.8761
+test,P1,P2,degradation,2,2,1.0,0.4063,2.4614
+test,P2,P0,amelioration,349,297,0.5559,0.7251,0.7666
+test,P2,P1,amelioration,38,37,0.6842,0.7251,0.9436

@@ -1,0 +1,65 @@
+split,Presentation,Horizon,n_test,size_R,models_in_R,best_AUC_val,AUC_val_range_in_R,AUC_test_range_in_R,XGBoost_in_R,ambiguity_0.4_%,ambiguity_0.5_%,ambiguity_0.5_CI95,ambiguity_0.6_%,top20_stable_share_%,top20_selected_by_>=80%_of_models_among_ever_%,top20_mean_f_i_among_ever,J_disjoint_q1,J_disjoint_q2,J_disjoint_q3
+43,B,W5,1486,5,"BiGRU-Attention,CNN2D-LSTM,GRU-Only,Transformer,XGBoost",0.7994,"7     0.0
+8     0.0
+9     0.0
+10    0.0
+11    0.0
+Name: AUC_val, dtype: float64","7     0.0
+8     0.0
+9     0.0
+10    0.0
+11    0.0
+Name: AUC_test, dtype: float64",True,24.5,20.5,"[18.3, 22.5]",17.8,60.4,71.3,0.79,0.791,0.832,
+43,B,W10,1414,5,"BiGRU-Attention,CNN2D-LSTM,GRU-Only,Transformer,XGBoost",0.8523,"19    0.0
+20    0.0
+21    0.0
+22    0.0
+23    0.0
+Name: AUC_val, dtype: float64","19    0.0
+20    0.0
+21    0.0
+22    0.0
+23    0.0
+Name: AUC_test, dtype: float64",True,19.5,19.2,"[17.3, 21.4]",17.1,65.6,75.1,0.818,0.822,0.881,
+43,B,W15,1365,6,"BiGRU-Attention,CNN2D-LSTM,GRU-Only,LogReg,Transformer,XGBoost",0.8904,"30    0.0
+31    0.0
+32    0.0
+33    0.0
+34    0.0
+35    0.0
+Name: AUC_val, dtype: float64","30    0.0
+31    0.0
+32    0.0
+33    0.0
+34    0.0
+35    0.0
+Name: AUC_test, dtype: float64",True,21.2,18.8,"[16.8, 20.7]",16.6,64.5,72.5,0.815,0.829,0.881,0.904
+43,J,W5,2409,5,"BiGRU-Attention,CNN2D-LSTM,GRU-Only,Transformer,XGBoost",0.7694,"43    0.0
+44    0.0
+45    0.0
+46    0.0
+47    0.0
+Name: AUC_val, dtype: float64","43    0.0
+44    0.0
+45    0.0
+46    0.0
+47    0.0
+Name: AUC_test, dtype: float64",True,18.2,17.3,"[15.9, 18.8]",13.0,56.9,67.9,0.781,0.763,0.804,
+43,J,W10,2305,5,"BiGRU-Attention,CNN2D-LSTM,GRU-Only,Transformer,XGBoost",0.8434,"55    0.0
+56    0.0
+57    0.0
+58    0.0
+59    0.0
+Name: AUC_val, dtype: float64","55    0.0
+56    0.0
+57    0.0
+58    0.0
+59    0.0
+Name: AUC_test, dtype: float64",True,20.6,19.3,"[17.8, 20.9]",15.3,66.9,75.7,0.825,0.825,0.866,
+43,J,W15,2236,3,"CNN2D-LSTM,Transformer,XGBoost",0.8754,"67    0.0
+68    0.0
+71    0.0
+Name: AUC_val, dtype: float64","67    0.0
+68    0.0
+71    0.0
+Name: AUC_test, dtype: float64",True,15.7,14.5,"[13.1, 15.8]",12.3,71.8,71.8,0.853,0.801,,

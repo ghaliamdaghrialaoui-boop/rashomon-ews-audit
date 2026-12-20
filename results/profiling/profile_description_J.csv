@@ -1,0 +1,4 @@
+profile_ae,n,outcome_at_risk_rate,total_clicks,unique_materials,active_days,activity_density,inactivity_gap,cumulative_clicks,click_slope,avg_score,score_std,submission_delay,num_submissions,fail_rate,cumulative_avg_score,score_slope
+0,61740,0.318,60.54,7.928,2.706,16.471,2.465,863.61,-13.243,12.712,0.0,-0.483,0.162,0.004,70.808,-0.218
+1,109781,0.351,41.48,5.566,2.063,12.422,3.167,665.712,-11.158,11.445,0.003,-0.518,0.157,0.008,72.656,0.249
+2,33642,0.575,8.544,1.525,0.648,4.328,5.375,135.568,-3.855,3.576,0.0,-0.276,0.053,0.001,25.6,0.01

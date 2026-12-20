@@ -1,0 +1,13 @@
+Representation,K,Silhouette,Davies_Bouldin,Calinski_Harabasz,Inertia
+Autoencoder+KMeans,3,0.2337,1.5246,3795.4014,89612.0781
+Autoencoder+KMeans,4,0.1975,1.8297,3093.9043,81717.1328
+Autoencoder+KMeans,5,0.2163,1.644,2728.7308,75055.4062
+Autoencoder+KMeans,6,0.2011,1.6815,2452.7313,70509.8906
+Autoencoder+KMeans,7,0.1789,1.8374,2247.2952,66854.8125
+Autoencoder+KMeans,8,0.1813,1.83,2053.1731,64375.6094
+KMeans classique,3,0.3134,1.4823,2146.9438,2266366.5
+KMeans classique,4,0.2135,1.5031,2016.908,2010969.75
+KMeans classique,5,0.2305,1.4137,1893.9021,1843490.875
+KMeans classique,6,0.1967,1.3511,1860.7818,1704665.5
+KMeans classique,7,0.2091,1.2144,1894.2088,1545173.75
+KMeans classique,8,0.2119,1.2457,1843.4598,1451224.25
